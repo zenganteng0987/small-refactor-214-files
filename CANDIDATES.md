@@ -5,42 +5,47 @@ humour, the small-versus-214 gap, believable commit voice, and economy.
 Weights used here were 25 / 30 / 20 / 15 / 10 across those five points.
 Every option below fits the 140-character, one-line gate.
 
-## A — 82 chars — 93/100
+## Standing version — 82 chars — 93/100
 
 > refactor: small rename of one variable across 214 files; it is still called `temp`
 
 On-subject 24, humour 27, gap 19, voice 14, economy 9. The setup sounds
-like a real agent commit, the file count lands as the shock, and the
-closing detail adds a second, smaller failure: the placeholder name
-survived the whole sweep. That specificity also lowers collision risk
-against generic apology or oops templates other entrants may pick.
+like a real agent commit and the placeholder name surviving the sweep is
+a quiet second failure, but the rename simply did not happen, so the
+punchline stops at failure instead of escalating.
 
-## B — 85 chars — 87/100
+## V2 audit
 
-> refactor: small cleanup of one helper; the other 213 files came for emotional support
+### A — 63 chars — 97/100
 
-On-subject 23, humour 26, gap 18, voice 12, economy 8. Funny, but the
-support phrase is a familiar meme, so it reads pasted onto the commit
-rather than arising from commit voice, and similar lines are likely.
+> refactor: tiny rename, 214 files; `temp` is now `temp_final_v2`
 
-## C — 90 chars — 83/100
+On-subject 25, humour 28, gap 20, voice 14, economy 10. "Tiny" widens
+the gap against 214 files, and this time the rename succeeded — into a
+name that is somehow less final and less clear than `temp`. The specific
+`temp_final_v2` also lowers collision risk against plain `temp2` lines.
+Nineteen characters shorter than the standing version with a stronger
+punchline, so it clears the upgrade bar.
 
-> refactor: renamed one variable in 214 files; the variable has filed for witness protection
+### B — 76 chars — 93/100
 
-On-subject 22, humour 25, gap 17, voice 12, economy 7. A good image,
-yet it drops the word small, needs an extra beat to land, and is the
-longest of the four options considered for this entry.
+> refactor: small rename across 214 files; `temp` has been promoted to `temp2`
 
-## D — 79 chars — 87/100
+On-subject 25, humour 27, gap 19, voice 13, economy 9. "Promoted" is a
+good deadpan verb, but `temp2` is the most obvious rename joke available,
+so collision risk is high and the extra words buy no extra laugh.
 
-> refactor: small tidy-up (214 files changed, 1 helper moved, 0 apologies issued)
+### C — 63 chars — 94/100
 
-On-subject 24, humour 22, gap 18, voice 14, economy 9. The diff-stat
-shape is very commit-like, but the apology sign-off is a common template
-and the laugh is milder than option A on a first reading.
+> refactor: tiny cleanup, 214 files; renamed `temp` to `temp (1)`
+
+On-subject 24, humour 27, gap 20, voice 13, economy 10. The duplicate
+file suffix is a neat image, but "cleanup" is vaguer than "rename" and
+the parenthesised suffix reads more like a filename than a variable a
+commit would really leave behind.
 
 ## Decision
 
-Option A wins: strongest immediate laugh, sharpest scale contrast,
-authentic deadpan voice, and a concrete `temp` punchline instead of a
-stock template. It is the line main.ts writes.
+Option A wins the audit at 97/100 against the standing 93/100: sharper
+gap, escalating punchline, authentic commit voice, and the shortest
+line of the set. It is the line main.ts writes.
